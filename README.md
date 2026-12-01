@@ -6,6 +6,7 @@ The platform also supports stock comparison, portfolio analysis, and daily India
 
 ## 🚀 Key Features
 
+
 ### 1. Multi-Agent Stock Analysis
 
 The system uses specialized agents to analyze different aspects of a stock:
